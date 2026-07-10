@@ -11,7 +11,7 @@
 <td align="center" width="35%">
 
 <!-- PROFILE PHOTO FROM GITHUB AVATAR awaischoudhary198 -->
-<img src="https://drive.google.com/file/d/149RKlCakWLPraXnXDBiiMj8s9BHXW3hQ/view?usp=drive_link"
+<img src="<img src="ME.jpeg" width="200px" />"
   style="border-radius: 50%; border: 5px solid #A855F7; box-shadow: 0 0 25px #A855F7;"
   alt="M. Awais Mustafa"
 />
