@@ -15,9 +15,7 @@
   style="border-radius: 50%; border: 5px solid #A855F7; box-shadow: 0 0 25px #A855F7;"
   alt="M. Awais Mustafa"
 />
-
 <br/><br/>
-
 **M. Awais Mustafa**
 
 *Full Stack Developer 🚀*
